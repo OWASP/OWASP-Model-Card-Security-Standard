@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # OWASP Model Card Security Standard
 
 > **Status: Draft — Incubating OWASP Project**  
@@ -122,3 +123,6 @@ This project is currently going through the OWASP new project process. Once acce
 This standard is published under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to use, adapt, and redistribute it — including commercially — as long as you give appropriate credit.
 
 Any tooling in this repository is licensed under [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+=======
+# OWASP-Model-Card-Security-Standard
+>>>>>>> owasp/main
