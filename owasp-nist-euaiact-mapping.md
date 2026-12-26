@@ -59,23 +59,23 @@ Organisations deploying high-risk AI systems must maintain technical documentati
 | EU AI Act Requirement | Annex IV Reference | Model Card Section(s) |
 |---|---|---|
 | General description of the system | Annex IV, 1(a) | Section 1 Model Overview; Section 2 Intended Use |
-| Description of elements and development process | Annex IV, 1(b) | Section 4 Architecture & Training; Section 3 Training Data |
-| Monitoring, functioning, and control | Annex IV, 1(c) | Section 7 Deployment Constraints |
-| Description of changes to the system | Annex IV, 1(d) | Section 12 Changelog |
+| Description of elements and development process | Annex IV, 2 | Section 4 Architecture & Training; Section 3 Training Data |
+| Monitoring, functioning, and control | Annex IV, 3 | Section 7 Deployment Constraints |
+| Description of changes to the system | Annex IV, 6 | Section 12 Changelog |
 | Description of hardware requirements | Annex IV, 1(e) | Section 4 Architecture & Training |
 | Training data and data governance | Annex IV, 2 | Section 3 Training Data |
 | Data validation and examination | Annex IV, 2(d) | Section 3.2 PII Assessment; Section 3.3 Data Provenance |
-| Technical measures for robustness | Annex IV, 3 | Section 5 Security Assessment |
-| Description of measures for human oversight | Annex IV, 6 | Section 7 Deployment Constraints |
-| Description of logging capabilities | Annex IV, 7 | Section 7 Deployment Constraints |
+| Technical measures for robustness and cybersecurity | Annex IV, 2(g), 2(h) | Section 5 Security Assessment |
+| Description of measures for human oversight | Annex IV, 2(e), 3 | Section 7 Deployment Constraints |
+| Description of logging capabilities | Article 12 (record-keeping); Annex IV, 2(g) (test logs) | Section 7 Deployment Constraints |
 
 ### Limited-Risk AI Systems
 
-Limited-risk systems (e.g. chatbots, deepfakes) face transparency obligations under Article 52. The model card supports this by documenting the intended use and constraints clearly in Sections 2 and 7.
+Limited-risk systems (e.g. chatbots, deepfakes) face transparency obligations under Article 50. The model card supports this by documenting the intended use and constraints clearly in Sections 2 and 7.
 
-### GPAI Models (General Purpose AI — Title VIII)
+### GPAI Models (General Purpose AI — Chapter V)
 
-For GPAI models, Article 53 requires providers to maintain technical documentation and cooperate with downstream deployers. Section 6 (Supply Chain) is particularly relevant here, as it documents base model provenance in a way that downstream users can reference.
+For GPAI models, Article 53 requires providers to maintain technical documentation and provide information and documentation to downstream providers that integrate the model (Article 53(1)(a) and (b)). Section 6 (Supply Chain) is particularly relevant here, as it documents base model provenance in a way that downstream users can reference.
 
 ---
 
