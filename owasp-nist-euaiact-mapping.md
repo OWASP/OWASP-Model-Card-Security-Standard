@@ -32,19 +32,19 @@ The NIST AI RMF is organised around four functions: Govern, Map, Measure, and Ma
 
 | NIST AI RMF Function | Sub-category | Model Card Section(s) |
 |---|---|---|
-| **Govern** | GOVERN 1.1 — Policies and processes for AI risk | Section 8 Regulatory & Compliance; Section 7 Deployment Constraints |
-| **Govern** | GOVERN 1.7 — Transparency and accountability | Section 1 Model Overview; Section 12 Changelog |
+| **Govern** | GOVERN 1.1 — Legal and regulatory requirements involving AI are understood, managed, and documented | Section 8 Regulatory & Compliance |
+| **Govern** | GOVERN 1.7 — Processes and procedures are in place for decommissioning and phasing out AI systems safely and in a manner that does not increase risks or decrease the organization's trustworthiness | Section 7 Deployment Constraints |
 | **Map** | MAP 1.1 — Context is established for AI risk | Section 2 Intended Use |
 | **Map** | MAP 1.5 — Organisational risk tolerances are defined | Section 3.2 PII Assessment (residual risk); Section 5.1 Known Vulnerabilities |
-| **Map** | MAP 2.2 — Data collection practices are documented | Section 3 Training Data |
+| **Map** | MAP 2.2 — Information about the AI system's knowledge limits and how system output may be utilized and overseen by humans is documented | Section 2 Intended Use; Section 7 Deployment Constraints |
 | **Map** | MAP 5.1 — Likelihood of AI risks is assessed | Section 5 Security Assessment; Section 9 Incident History |
 | **Measure** | MEASURE 2.5 — Privacy risks are assessed | Section 3.2 PII Assessment |
 | **Measure** | MEASURE 2.6 — Evaluation of AI system performance | Section 10 Evaluation & Performance |
 | **Measure** | MEASURE 2.7 — AI system security is evaluated | Section 5.2 Adversarial Testing |
 | **Measure** | MEASURE 4.1 — Measurement approaches are documented | Section 10 Evaluation & Performance |
 | **Manage** | MANAGE 1.3 — Response and recovery processes | Section 9 Incident History |
-| **Manage** | MANAGE 2.4 — Mechanisms to sustain effectiveness | Section 12 Changelog; Section 5.1 Known Vulnerabilities |
-| **Manage** | MANAGE 3.1 — Risk treatment plans | Section 7 Deployment Constraints |
+| **Manage** | MANAGE 2.4 — Mechanisms are in place and applied, and responsibilities are assigned and understood, to supersede, disengage, or deactivate AI systems that demonstrate performance or outcomes inconsistent with intended use | Section 7 Deployment Constraints |
+| **Manage** | MANAGE 3.1 — AI risks and benefits from third-party resources are regularly monitored, and risk controls are applied and documented | Section 6 Supply Chain |
 
 ---
 
